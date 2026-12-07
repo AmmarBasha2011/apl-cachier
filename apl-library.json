@@ -1,0 +1,20 @@
+{
+  "name": "cachier",
+  "package": "cachier",
+  "version": "1.0.0",
+  "title": "مكتبة cachier — مكتبة cachier للغة APL للغة APL",
+  "description": "مكتبة cachier للغة APL. كلمات عربية للغة APL تلف حزمة cachier.",
+  "entry": "cachier_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cachier"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cachier"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cachier"
+}
