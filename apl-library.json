@@ -3,7 +3,7 @@
  "package": "cachier",
  "version": "1.0.0",
  "title": "مكتبة cachier للغة APL",
- "description": "مكتبة cachier للغة APL. كلمات عربية للغة APL تلف حزمة cachier.",
+ "description": "تخزين مؤقت دائم لدوال بايثون بأسماء عربية: الإعدادات، ودالة التجزئة، والقيم الافتراضية.",
  "entry": "cachier_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
